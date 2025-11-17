@@ -1,0 +1,16 @@
+name: Simple CI Pipeline
+
+on:
+  push:
+
+jobs:
+  run-script:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run CI message script
+        run: |
+          echo "CI pipeline Executes"
